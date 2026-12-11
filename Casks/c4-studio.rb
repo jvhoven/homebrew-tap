@@ -1,9 +1,9 @@
 # Template for the C4 Studio cask in https://github.com/jvhoven/homebrew-tap.
-# scripts/update-tap.sh fills in 1.2.1 and 1a07874f3f3196bdd8e382096affaf17f63e605365a70caeac70f0564458ceb7 on every release;
+# scripts/update-tap.sh fills in 1.2.2 and 38fa08bba76eaacff6210e45f920eac3094d6ef7bebe6c6686407d0cb6b79c40 on every release;
 # edit this file, not the copy in the tap.
 cask "c4-studio" do
-  version "1.2.1"
-  sha256 "1a07874f3f3196bdd8e382096affaf17f63e605365a70caeac70f0564458ceb7"
+  version "1.2.2"
+  sha256 "38fa08bba76eaacff6210e45f920eac3094d6ef7bebe6c6686407d0cb6b79c40"
 
   url "https://github.com/jvhoven/homebrew-tap/releases/download/c4-studio-v#{version}/C4-Studio-#{version}-macos.dmg"
   name "C4 Studio"
