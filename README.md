@@ -7,7 +7,7 @@ brew install --cask jvhoven/tap/c4-studio   # the app
 brew install jvhoven/tap/c4                 # the `c4` command line tool
 ```
 
-Upgrade with `brew upgrade`. Both need macOS 12 or later and run on Apple silicon and Intel.
+Upgrade with `brew upgrade`. Both need an Apple silicon Mac with macOS 12 or later. Intel Macs aren't supported.
 
 C4 Studio isn't notarized by Apple. The cask removes the download quarantine after installing, so the app opens normally.
 
