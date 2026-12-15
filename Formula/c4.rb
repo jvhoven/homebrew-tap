@@ -1,12 +1,12 @@
 # Template for the c4 formula in https://github.com/jvhoven/homebrew-tap.
-# scripts/update-tap.sh fills in 1.3.0 and 1a1cfa2d4efb0e7b3d0ea3ba2e6015c8e13bc7c5906a0adf8f10e530c7ffd407 on every release;
+# scripts/update-tap.sh fills in 1.4.0 and 5e5903fdcbf7413f0a6f4d477a670deeae14691d3f199f3709a41651744a82ac on every release;
 # edit this file, not the copy in the tap.
 class C4 < Formula
   desc "Read and edit C4 Studio architecture models from the command line"
   homepage "https://github.com/jvhoven/homebrew-tap"
-  url "https://github.com/jvhoven/homebrew-tap/releases/download/c4-studio-v1.3.0/c4-1.3.0-macos-arm64.tar.gz"
-  version "1.3.0"
-  sha256 "1a1cfa2d4efb0e7b3d0ea3ba2e6015c8e13bc7c5906a0adf8f10e530c7ffd407"
+  url "https://github.com/jvhoven/homebrew-tap/releases/download/c4-studio-v1.4.0/c4-1.4.0-macos-arm64.tar.gz"
+  version "1.4.0"
+  sha256 "5e5903fdcbf7413f0a6f4d477a670deeae14691d3f199f3709a41651744a82ac"
   license "GPL-3.0-or-later"
 
   depends_on arch: :arm64
